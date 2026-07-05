@@ -1,0 +1,56 @@
+[
+  {
+    "target": "runge2d_0.3",
+    "method": "rho_aware",
+    "psnr": "59.30 \u00b1 1.30",
+    "psnr_mean": 59.302808233901125,
+    "loss": "1.123e-06 \u00b1 3.595e-07",
+    "theta_init": "1.112 \u00b1 0.009",
+    "theta_final": "1.112 \u00b1 0.009"
+  },
+  {
+    "target": "runge2d_0.3",
+    "method": "xavier",
+    "psnr": "39.76 \u00b1 1.35",
+    "psnr_mean": 39.756923911068085,
+    "loss": "1.010e-04 \u00b1 2.789e-05",
+    "theta_init": "8.680 \u00b1 0.675",
+    "theta_final": "1.423 \u00b1 0.039"
+  },
+  {
+    "target": "runge2d_0.3",
+    "method": "small_0.1",
+    "psnr": "40.33 \u00b1 2.78",
+    "psnr_mean": 40.33345450121007,
+    "loss": "1.070e-04 \u00b1 8.402e-05",
+    "theta_init": "9.015 \u00b1 0.703",
+    "theta_final": "1.413 \u00b1 0.033"
+  },
+  {
+    "target": "runge2d_0.5",
+    "method": "rho_aware",
+    "psnr": "59.57 \u00b1 2.13",
+    "psnr_mean": 59.568273852364676,
+    "loss": "1.007e-06 \u00b1 6.370e-07",
+    "theta_init": "1.193 \u00b1 0.017",
+    "theta_final": "1.196 \u00b1 0.016"
+  },
+  {
+    "target": "runge2d_0.5",
+    "method": "xavier",
+    "psnr": "44.31 \u00b1 4.86",
+    "psnr_mean": 44.305184962295286,
+    "loss": "5.166e-05 \u00b1 5.510e-05",
+    "theta_init": "8.680 \u00b1 0.675",
+    "theta_final": "1.617 \u00b1 0.034"
+  },
+  {
+    "target": "runge2d_0.5",
+    "method": "small_0.1",
+    "psnr": "48.48 \u00b1 3.15",
+    "psnr_mean": 48.47630019366174,
+    "loss": "1.411e-05 \u00b1 8.271e-06",
+    "theta_init": "9.015 \u00b1 0.703",
+    "theta_final": "1.608 \u00b1 0.032"
+  }
+]

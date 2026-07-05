@@ -1,0 +1,438 @@
+
+======================================================================
+  N=20 uniform | ADAM | patience=3000
+======================================================================
+         NoReg | N=20 seed=42 ... best_te=3.390e-02 @ep=9300 θ=1.312 [18.2s]
+         NoReg | N=20 seed=123 ... best_te=4.514e-02 @ep=400 θ=2.004 [4.8s]
+         NoReg | N=20 seed=456 ... best_te=6.445e-02 @ep=4200 θ=1.442 [10.4s]
+         NoReg | N=20 seed=789 ... best_te=3.614e-02 @ep=700 θ=2.449 [5.2s]
+         NoReg | N=20 seed=1024 ... best_te=3.700e-02 @ep=9200 θ=1.411 [17.8s]
+       WD 1e-3 | N=20 seed=42 ... best_te=5.023e-02 @ep=500 θ=3.891 [7.4s]
+       WD 1e-3 | N=20 seed=123 ... best_te=4.870e-02 @ep=500 θ=3.539 [7.2s]
+       WD 1e-3 | N=20 seed=456 ... best_te=7.074e-02 @ep=100 θ=3.776 [6.3s]
+       WD 1e-3 | N=20 seed=789 ... best_te=3.662e-02 @ep=100 θ=3.738 [7.4s]
+       WD 1e-3 | N=20 seed=1024 ... best_te=4.907e-02 @ep=100 θ=3.763 [9.0s]
+       WD 3e-3 | N=20 seed=42 ... best_te=5.059e-02 @ep=200 θ=4.130 [7.8s]
+       WD 3e-3 | N=20 seed=123 ... best_te=5.034e-02 @ep=300 θ=4.599 [8.1s]
+       WD 3e-3 | N=20 seed=456 ... best_te=6.265e-02 @ep=5500 θ=2.886 [22.2s]
+       WD 3e-3 | N=20 seed=789 ... best_te=3.500e-02 @ep=100 θ=3.764 [8.5s]
+       WD 3e-3 | N=20 seed=1024 ... best_te=5.057e-02 @ep=200 θ=4.146 [7.0s]
+       WD 1e-2 | N=20 seed=42 ... best_te=5.277e-02 @ep=200 θ=4.131 [8.1s]
+       WD 1e-2 | N=20 seed=123 ... best_te=6.024e-02 @ep=300 θ=4.588 [8.9s]
+       WD 1e-2 | N=20 seed=456 ... best_te=6.790e-02 @ep=300 θ=4.609 [7.0s]
+       WD 1e-2 | N=20 seed=789 ... best_te=3.594e-02 @ep=200 θ=4.143 [9.6s]
+       WD 1e-2 | N=20 seed=1024 ... best_te=6.139e-02 @ep=200 θ=4.147 [6.9s]
+        rho+WD | N=20 seed=42 ... best_te=4.013e-02 @ep=500 θ=1.405 [9.4s]
+        rho+WD | N=20 seed=123 ... best_te=5.176e-02 @ep=200 θ=1.657 [8.5s]
+        rho+WD | N=20 seed=456 ... best_te=6.529e-02 @ep=1200 θ=1.367 [11.1s]
+        rho+WD | N=20 seed=789 ... best_te=3.415e-02 @ep=100 θ=2.041 [8.1s]
+        rho+WD | N=20 seed=1024 ... best_te=3.253e-02 @ep=1300 θ=1.381 [16.1s]
+      Adaptive | N=20 seed=42 ... best_te=4.850e-02 @ep=3100 θ=2.419 [16.9s]
+      Adaptive | N=20 seed=123 ... best_te=4.624e-02 @ep=4500 θ=1.365 [18.7s]
+      Adaptive | N=20 seed=456 ... best_te=7.074e-02 @ep=100 θ=3.776 [11.7s]
+      Adaptive | N=20 seed=789 ... best_te=3.662e-02 @ep=100 θ=3.738 [7.7s]
+      Adaptive | N=20 seed=1024 ... best_te=4.907e-02 @ep=100 θ=3.763 [8.4s]
+     Cosine-WD | N=20 seed=42 ... best_te=5.059e-02 @ep=200 θ=4.130 [8.8s]
+     Cosine-WD | N=20 seed=123 ... best_te=5.034e-02 @ep=300 θ=4.599 [7.3s]
+     Cosine-WD | N=20 seed=456 ... best_te=6.263e-02 @ep=2700 θ=2.872 [13.3s]
+     Cosine-WD | N=20 seed=789 ... best_te=3.453e-02 @ep=2600 θ=2.587 [16.0s]
+     Cosine-WD | N=20 seed=1024 ... best_te=5.057e-02 @ep=200 θ=4.146 [10.2s]
+  Saved: /Users/yangkeyin/Documents/GitHub/NN-Complex-Singularity/src/experiments/../../results/exp_h_v4_es/figures/exp_h_v4_es_adam_n20.png
+
+--- N=20 ADAM Summary (Early Stop) ---
+Method               Train   BestTest       ±std   BestEp    ρ_fin
+--------------------------------------------------------------
+NoReg            1.697e-02  4.333e-02 ±1.123e-02     4760    1.724
+WD 1e-3          4.635e-02  5.107e-02 ±1.101e-02      260    3.741
+WD 3e-3          4.816e-02  4.983e-02 ±8.782e-03     1260    3.905
+WD 1e-2          5.111e-02  5.565e-02 ±1.096e-02      240    4.323
+rho+WD           2.504e-02  4.477e-02 ±1.228e-02      660    1.570
+Adaptive         4.464e-02  5.024e-02 ±1.119e-02     1580    3.012
+Cosine-WD        4.877e-02  4.973e-02 ±8.936e-03     1200    3.667
+
+======================================================================
+  N=40 uniform | ADAM | patience=3000
+======================================================================
+         NoReg | N=40 seed=42 ... best_te=1.752e-02 @ep=2200 θ=1.576 [11.8s]
+         NoReg | N=40 seed=123 ... best_te=3.694e-02 @ep=1100 θ=1.533 [8.0s]
+         NoReg | N=40 seed=456 ... best_te=3.038e-02 @ep=2800 θ=1.596 [10.8s]
+         NoReg | N=40 seed=789 ... best_te=2.185e-02 @ep=1800 θ=1.351 [10.0s]
+         NoReg | N=40 seed=1024 ... best_te=2.066e-02 @ep=2000 θ=1.548 [8.7s]
+       WD 1e-3 | N=40 seed=42 ... best_te=3.714e-02 @ep=3400 θ=2.818 [24.4s]
+       WD 1e-3 | N=40 seed=123 ... best_te=4.093e-02 @ep=100 θ=3.754 [12.2s]
+       WD 1e-3 | N=40 seed=456 ... best_te=3.746e-02 @ep=100 θ=3.779 [7.3s]
+       WD 1e-3 | N=40 seed=789 ... best_te=3.242e-02 @ep=800 θ=3.372 [9.4s]
+       WD 1e-3 | N=40 seed=1024 ... best_te=3.274e-02 @ep=100 θ=3.766 [8.8s]
+       WD 3e-3 | N=40 seed=42 ... best_te=3.926e-02 @ep=200 θ=4.134 [13.5s]
+       WD 3e-3 | N=40 seed=123 ... best_te=3.816e-02 @ep=1300 θ=2.554 [24.2s]
+       WD 3e-3 | N=40 seed=456 ... best_te=3.163e-02 @ep=100 θ=3.778 [13.7s]
+       WD 3e-3 | N=40 seed=789 ... best_te=3.304e-02 @ep=300 θ=4.610 [12.3s]
+       WD 3e-3 | N=40 seed=1024 ... best_te=3.222e-02 @ep=100 θ=3.765 [9.8s]
+       WD 1e-2 | N=40 seed=42 ... best_te=4.243e-02 @ep=300 θ=4.582 [9.5s]
+       WD 1e-2 | N=40 seed=123 ... best_te=3.420e-02 @ep=900 θ=3.218 [12.7s]
+       WD 1e-2 | N=40 seed=456 ... best_te=3.132e-02 @ep=500 θ=3.744 [10.1s]
+       WD 1e-2 | N=40 seed=789 ... best_te=3.549e-02 @ep=200 θ=4.143 [10.8s]
+       WD 1e-2 | N=40 seed=1024 ... best_te=3.271e-02 @ep=200 θ=4.146 [14.5s]
+        rho+WD | N=40 seed=42 ... best_te=2.225e-02 @ep=700 θ=1.377 [15.0s]
+        rho+WD | N=40 seed=123 ... best_te=3.277e-02 @ep=700 θ=1.411 [18.7s]
+        rho+WD | N=40 seed=456 ... best_te=2.867e-02 @ep=1500 θ=1.365 [25.4s]
+        rho+WD | N=40 seed=789 ... best_te=1.914e-02 @ep=700 θ=1.401 [18.8s]
+        rho+WD | N=40 seed=1024 ... best_te=1.482e-02 @ep=700 θ=1.405 [13.2s]
+      Adaptive | N=40 seed=42 ... best_te=2.840e-02 @ep=5800 θ=2.464 [23.4s]
+      Adaptive | N=40 seed=123 ... best_te=4.093e-02 @ep=100 θ=3.754 [11.4s]
+      Adaptive | N=40 seed=456 ... best_te=3.746e-02 @ep=100 θ=3.779 [14.8s]
+      Adaptive | N=40 seed=789 ... best_te=3.111e-02 @ep=3800 θ=1.388 [29.4s]
+      Adaptive | N=40 seed=1024 ... best_te=3.274e-02 @ep=100 θ=3.766 [12.4s]
+     Cosine-WD | N=40 seed=42 ... best_te=3.926e-02 @ep=200 θ=4.134 [8.6s]
+     Cosine-WD | N=40 seed=123 ... best_te=3.816e-02 @ep=2700 θ=2.550 [30.2s]
+     Cosine-WD | N=40 seed=456 ... best_te=3.163e-02 @ep=100 θ=3.778 [11.2s]
+     Cosine-WD | N=40 seed=789 ... best_te=3.304e-02 @ep=300 θ=4.610 [9.7s]
+     Cosine-WD | N=40 seed=1024 ... best_te=3.222e-02 @ep=100 θ=3.765 [10.5s]
+  Saved: /Users/yangkeyin/Documents/GitHub/NN-Complex-Singularity/src/experiments/../../results/exp_h_v4_es/figures/exp_h_v4_es_adam_n40.png
+
+--- N=40 ADAM Summary (Early Stop) ---
+Method               Train   BestTest       ±std   BestEp    ρ_fin
+--------------------------------------------------------------
+NoReg            1.990e-02  2.547e-02 ±7.144e-03     1980    1.521
+WD 1e-3          6.383e-02  3.614e-02 ±3.198e-03      900    3.498
+WD 3e-3          6.626e-02  3.486e-02 ±3.192e-03      400    3.768
+WD 1e-2          6.972e-02  3.523e-02 ±3.864e-03      420    3.966
+rho+WD           1.730e-02  2.353e-02 ±6.461e-03      860    1.392
+Adaptive         5.212e-02  3.413e-02 ±4.500e-03     1980    3.030
+Cosine-WD        6.625e-02  3.486e-02 ±3.192e-03      680    3.767
+
+======================================================================
+  N=60 uniform | ADAM | patience=3000
+======================================================================
+         NoReg | N=60 seed=42 ... best_te=1.908e-02 @ep=1500 θ=1.521 [12.9s]
+         NoReg | N=60 seed=123 ... best_te=3.579e-02 @ep=1200 θ=1.986 [11.5s]
+         NoReg | N=60 seed=456 ... best_te=2.155e-02 @ep=3100 θ=1.518 [16.6s]
+         NoReg | N=60 seed=789 ... best_te=1.963e-02 @ep=3100 θ=1.381 [17.4s]
+         NoReg | N=60 seed=1024 ... best_te=2.611e-02 @ep=4500 θ=1.342 [20.4s]
+       WD 1e-3 | N=60 seed=42 ... best_te=3.353e-02 @ep=100 θ=3.752 [10.1s]
+       WD 1e-3 | N=60 seed=123 ... best_te=4.132e-02 @ep=100 θ=3.769 [12.6s]
+       WD 1e-3 | N=60 seed=456 ... best_te=3.161e-02 @ep=7600 θ=2.903 [41.8s]
+       WD 1e-3 | N=60 seed=789 ... best_te=3.201e-02 @ep=100 θ=3.762 [10.2s]
+       WD 1e-3 | N=60 seed=1024 ... best_te=3.195e-02 @ep=100 θ=3.766 [11.1s]
+       WD 3e-3 | N=60 seed=42 ... best_te=3.388e-02 @ep=100 θ=3.753 [19.3s]
+       WD 3e-3 | N=60 seed=123 ... best_te=4.160e-02 @ep=200 θ=4.148 [12.6s]
+       WD 3e-3 | N=60 seed=456 ... best_te=3.214e-02 @ep=300 θ=4.642 [11.9s]
+       WD 3e-3 | N=60 seed=789 ... best_te=3.199e-02 @ep=200 θ=4.151 [10.1s]
+       WD 3e-3 | N=60 seed=1024 ... best_te=3.212e-02 @ep=400 θ=4.910 [12.4s]
+       WD 1e-2 | N=60 seed=42 ... best_te=3.678e-02 @ep=300 θ=4.580 [12.6s]
+       WD 1e-2 | N=60 seed=123 ... best_te=4.398e-02 @ep=200 θ=4.137 [11.4s]
+       WD 1e-2 | N=60 seed=456 ... best_te=3.392e-02 @ep=300 θ=4.615 [11.8s]
+       WD 1e-2 | N=60 seed=789 ... best_te=3.330e-02 @ep=200 θ=4.143 [9.4s]
+       WD 1e-2 | N=60 seed=1024 ... best_te=3.401e-02 @ep=300 θ=4.601 [13.1s]
+        rho+WD | N=60 seed=42 ... best_te=1.724e-02 @ep=700 θ=1.377 [20.4s]
+        rho+WD | N=60 seed=123 ... best_te=2.808e-02 @ep=1100 θ=1.389 [19.5s]
+        rho+WD | N=60 seed=456 ... best_te=1.997e-02 @ep=1500 θ=1.365 [22.4s]
+        rho+WD | N=60 seed=789 ... best_te=1.540e-02 @ep=1100 θ=1.379 [20.9s]
+        rho+WD | N=60 seed=1024 ... best_te=1.885e-02 @ep=800 θ=1.396 [18.0s]
+      Adaptive | N=60 seed=42 ... best_te=3.353e-02 @ep=100 θ=3.752 [12.1s]
+      Adaptive | N=60 seed=123 ... best_te=4.132e-02 @ep=100 θ=3.769 [12.3s]
+      Adaptive | N=60 seed=456 ... best_te=2.335e-02 @ep=7300 θ=1.986 [45.2s]
+      Adaptive | N=60 seed=789 ... best_te=3.182e-02 @ep=3100 θ=3.069 [19.7s]
+      Adaptive | N=60 seed=1024 ... best_te=3.195e-02 @ep=100 θ=3.766 [14.9s]
+     Cosine-WD | N=60 seed=42 ... best_te=3.386e-02 @ep=2400 θ=2.509 [23.2s]
+     Cosine-WD | N=60 seed=123 ... best_te=4.160e-02 @ep=200 θ=4.148 [10.6s]
+     Cosine-WD | N=60 seed=456 ... best_te=3.214e-02 @ep=300 θ=4.642 [11.3s]
+     Cosine-WD | N=60 seed=789 ... best_te=3.199e-02 @ep=200 θ=4.151 [13.8s]
+     Cosine-WD | N=60 seed=1024 ... best_te=3.212e-02 @ep=400 θ=4.910 [13.6s]
+  Saved: /Users/yangkeyin/Documents/GitHub/NN-Complex-Singularity/src/experiments/../../results/exp_h_v4_es/figures/exp_h_v4_es_adam_n60.png
+
+--- N=60 ADAM Summary (Early Stop) ---
+Method               Train   BestTest       ±std   BestEp    ρ_fin
+--------------------------------------------------------------
+NoReg            2.836e-02  2.443e-02 ±6.195e-03     2680    1.550
+WD 1e-3          6.764e-02  3.408e-02 ±3.679e-03     1600    3.590
+WD 3e-3          6.802e-02  3.435e-02 ±3.695e-03      240    4.321
+WD 1e-2          6.989e-02  3.640e-02 ±3.979e-03      260    4.415
+rho+WD           2.223e-02  1.991e-02 ±4.367e-03     1040    1.381
+Adaptive         5.773e-02  3.239e-02 ±5.715e-03     2140    3.268
+Cosine-WD        6.819e-02  3.434e-02 ±3.695e-03      700    4.072
+
+======================================================================
+  N=80 uniform | ADAM | patience=3000
+======================================================================
+         NoReg | N=80 seed=42 ... best_te=1.844e-02 @ep=2200 θ=1.545 [16.9s]
+         NoReg | N=80 seed=123 ... best_te=2.219e-02 @ep=3800 θ=1.287 [26.3s]
+         NoReg | N=80 seed=456 ... best_te=1.866e-02 @ep=1600 θ=1.833 [15.7s]
+         NoReg | N=80 seed=789 ... best_te=1.912e-02 @ep=2200 θ=1.395 [22.8s]
+         NoReg | N=80 seed=1024 ... best_te=2.109e-02 @ep=1300 θ=1.652 [20.5s]
+       WD 1e-3 | N=80 seed=42 ... best_te=3.292e-02 @ep=100 θ=3.756 [12.1s]
+       WD 1e-3 | N=80 seed=123 ... best_te=3.618e-02 @ep=200 θ=4.128 [17.2s]
+       WD 1e-3 | N=80 seed=456 ... best_te=3.257e-02 @ep=3300 θ=2.864 [41.0s]
+       WD 1e-3 | N=80 seed=789 ... best_te=3.143e-02 @ep=4700 θ=3.132 [41.9s]
+       WD 1e-3 | N=80 seed=1024 ... best_te=3.348e-02 @ep=5900 θ=2.850 [27.9s]
+       WD 3e-3 | N=80 seed=42 ... best_te=3.360e-02 @ep=500 θ=4.056 [10.0s]
+       WD 3e-3 | N=80 seed=123 ... best_te=3.594e-02 @ep=300 θ=4.620 [8.6s]
+       WD 3e-3 | N=80 seed=456 ... best_te=3.325e-02 @ep=700 θ=3.513 [10.8s]
+       WD 3e-3 | N=80 seed=789 ... best_te=3.170e-02 @ep=300 θ=4.615 [9.6s]
+       WD 3e-3 | N=80 seed=1024 ... best_te=3.352e-02 @ep=100 θ=3.766 [8.9s]
+       WD 1e-2 | N=80 seed=42 ... best_te=3.581e-02 @ep=300 θ=4.583 [9.8s]
+       WD 1e-2 | N=80 seed=123 ... best_te=3.523e-02 @ep=300 θ=4.599 [9.9s]
+       WD 1e-2 | N=80 seed=456 ... best_te=3.605e-02 @ep=300 θ=4.612 [10.2s]
+       WD 1e-2 | N=80 seed=789 ... best_te=3.193e-02 @ep=300 θ=4.599 [10.8s]
+       WD 1e-2 | N=80 seed=1024 ... best_te=3.563e-02 @ep=300 θ=4.599 [10.3s]
+        rho+WD | N=80 seed=42 ... best_te=1.502e-02 @ep=800 θ=1.370 [14.4s]
+        rho+WD | N=80 seed=123 ... best_te=2.113e-02 @ep=3300 θ=1.398 [23.4s]
+        rho+WD | N=80 seed=456 ... best_te=1.428e-02 @ep=7000 θ=1.443 [33.1s]
+        rho+WD | N=80 seed=789 ... best_te=1.046e-02 @ep=1400 θ=1.375 [16.0s]
+        rho+WD | N=80 seed=1024 ... best_te=1.682e-02 @ep=1000 θ=1.386 [13.9s]
+      Adaptive | N=80 seed=42 ... best_te=3.292e-02 @ep=100 θ=3.756 [9.6s]
+      Adaptive | N=80 seed=123 ... best_te=3.618e-02 @ep=200 θ=4.128 [8.3s]
+      Adaptive | N=80 seed=456 ... best_te=3.255e-02 @ep=6000 θ=2.289 [27.0s]
+      Adaptive | N=80 seed=789 ... best_te=3.153e-02 @ep=2900 θ=2.976 [18.1s]
+      Adaptive | N=80 seed=1024 ... best_te=3.376e-02 @ep=1900 θ=2.841 [13.8s]
+     Cosine-WD | N=80 seed=42 ... best_te=3.366e-02 @ep=500 θ=4.057 [11.0s]
+     Cosine-WD | N=80 seed=123 ... best_te=3.594e-02 @ep=300 θ=4.620 [9.4s]
+     Cosine-WD | N=80 seed=456 ... best_te=3.324e-02 @ep=700 θ=3.513 [10.5s]
+     Cosine-WD | N=80 seed=789 ... best_te=3.170e-02 @ep=300 θ=4.615 [9.1s]
+     Cosine-WD | N=80 seed=1024 ... best_te=3.352e-02 @ep=100 θ=3.766 [10.5s]
+  Saved: /Users/yangkeyin/Documents/GitHub/NN-Complex-Singularity/src/experiments/../../results/exp_h_v4_es/figures/exp_h_v4_es_adam_n80.png
+
+--- N=80 ADAM Summary (Early Stop) ---
+Method               Train   BestTest       ±std   BestEp    ρ_fin
+--------------------------------------------------------------
+NoReg            2.694e-02  1.990e-02 ±1.479e-03     2220    1.542
+WD 1e-3          6.010e-02  3.332e-02 ±1.582e-03     2840    3.346
+WD 3e-3          6.097e-02  3.360e-02 ±1.358e-03      380    4.114
+WD 1e-2          6.248e-02  3.493e-02 ±1.523e-03      300    4.598
+rho+WD           2.710e-02  1.554e-02 ±3.480e-03     2700    1.394
+Adaptive         5.993e-02  3.339e-02 ±1.570e-03     2220    3.198
+Cosine-WD        6.100e-02  3.361e-02 ±1.358e-03      380    4.114
+
+======================================================================
+  N=20 uniform | SGD | patience=3000
+======================================================================
+         NoReg | N=20 seed=42 ... best_te=5.007e-02 @ep=13900 θ=3.416 [17.1s]
+         NoReg | N=20 seed=123 ... best_te=4.833e-02 @ep=17200 θ=3.412 [18.0s]
+         NoReg | N=20 seed=456 ... best_te=5.730e-02 @ep=2700 θ=3.432 [4.9s]
+         NoReg | N=20 seed=789 ... best_te=3.498e-02 @ep=5700 θ=3.383 [7.7s]
+         NoReg | N=20 seed=1024 ... best_te=4.860e-02 @ep=9300 θ=3.421 [10.2s]
+       WD 1e-3 | N=20 seed=42 ... best_te=5.054e-02 @ep=29999 θ=3.641 [44.4s]
+       WD 1e-3 | N=20 seed=123 ... best_te=4.886e-02 @ep=29999 θ=3.938 [45.1s]
+       WD 1e-3 | N=20 seed=456 ... best_te=5.820e-02 @ep=3200 θ=3.619 [9.4s]
+       WD 1e-3 | N=20 seed=789 ... best_te=3.498e-02 @ep=6100 θ=3.740 [13.8s]
+       WD 1e-3 | N=20 seed=1024 ... best_te=4.929e-02 @ep=15400 θ=4.453 [26.9s]
+       WD 3e-3 | N=20 seed=42 ... best_te=5.248e-02 @ep=8900 θ=4.294 [18.1s]
+       WD 3e-3 | N=20 seed=123 ... best_te=5.424e-02 @ep=13500 θ=4.370 [25.0s]
+       WD 3e-3 | N=20 seed=456 ... best_te=6.085e-02 @ep=5100 θ=4.438 [12.8s]
+       WD 3e-3 | N=20 seed=789 ... best_te=3.489e-02 @ep=6900 θ=4.377 [15.9s]
+       WD 3e-3 | N=20 seed=1024 ... best_te=5.441e-02 @ep=16500 θ=4.968 [28.8s]
+       WD 1e-2 | N=20 seed=42 ... best_te=5.796e-02 @ep=4000 θ=5.473 [11.0s]
+       WD 1e-2 | N=20 seed=123 ... best_te=9.334e-02 @ep=1200 θ=4.218 [6.1s]
+       WD 1e-2 | N=20 seed=456 ... best_te=9.170e-02 @ep=900 θ=4.020 [5.4s]
+       WD 1e-2 | N=20 seed=789 ... best_te=3.932e-02 @ep=5100 θ=5.283 [12.5s]
+       WD 1e-2 | N=20 seed=1024 ... best_te=8.834e-02 @ep=700 θ=3.884 [4.7s]
+        rho+WD | N=20 seed=42 ... best_te=5.026e-02 @ep=1000 θ=1.368 [8.4s]
+        rho+WD | N=20 seed=123 ... best_te=4.984e-02 @ep=1700 θ=1.376 [10.3s]
+        rho+WD | N=20 seed=456 ... best_te=6.801e-02 @ep=1500 θ=1.374 [10.3s]
+        rho+WD | N=20 seed=789 ... best_te=3.503e-02 @ep=700 θ=1.356 [8.6s]
+        rho+WD | N=20 seed=1024 ... best_te=5.159e-02 @ep=2200 θ=1.414 [11.4s]
+      Adaptive | N=20 seed=42 ... best_te=5.008e-02 @ep=15000 θ=3.566 [27.8s]
+      Adaptive | N=20 seed=123 ... best_te=4.835e-02 @ep=18100 θ=3.391 [33.9s]
+      Adaptive | N=20 seed=456 ... best_te=5.753e-02 @ep=3200 θ=3.574 [10.7s]
+      Adaptive | N=20 seed=789 ... best_te=3.502e-02 @ep=5800 θ=3.525 [12.7s]
+      Adaptive | N=20 seed=1024 ... best_te=4.875e-02 @ep=10100 θ=3.571 [19.0s]
+     Cosine-WD | N=20 seed=42 ... best_te=4.959e-02 @ep=29999 θ=3.248 [45.9s]
+     Cosine-WD | N=20 seed=123 ... best_te=4.899e-02 @ep=29999 θ=3.638 [44.8s]
+     Cosine-WD | N=20 seed=456 ... best_te=6.062e-02 @ep=5200 θ=4.432 [11.8s]
+     Cosine-WD | N=20 seed=789 ... best_te=3.491e-02 @ep=6800 θ=4.388 [15.1s]
+     Cosine-WD | N=20 seed=1024 ... best_te=4.892e-02 @ep=24800 θ=3.873 [43.5s]
+  Saved: /Users/yangkeyin/Documents/GitHub/NN-Complex-Singularity/src/experiments/../../results/exp_h_v4_es/figures/exp_h_v4_es_sgd_n20.png
+
+--- N=20 SGD Summary (Early Stop) ---
+Method               Train   BestTest       ±std   BestEp    ρ_fin
+--------------------------------------------------------------
+NoReg            4.765e-02  4.786e-02 ±7.222e-03     9760    3.413
+WD 1e-3          4.786e-02  4.837e-02 ±7.505e-03    16940    3.878
+WD 3e-3          4.900e-02  5.137e-02 ±8.720e-03    10180    4.490
+WD 1e-2          6.158e-02  7.413e-02 ±2.169e-02     2380    4.576
+rho+WD           4.885e-02  5.095e-02 ±1.045e-02     1420    1.377
+Adaptive         4.754e-02  4.794e-02 ±7.270e-03    10440    3.525
+Cosine-WD        4.777e-02  4.861e-02 ±8.164e-03    19360    3.916
+
+======================================================================
+  N=40 uniform | SGD | patience=3000
+======================================================================
+         NoReg | N=40 seed=42 ... best_te=3.830e-02 @ep=9900 θ=3.402 [13.4s]
+         NoReg | N=40 seed=123 ... best_te=3.769e-02 @ep=800 θ=3.407 [3.5s]
+         NoReg | N=40 seed=456 ... best_te=3.214e-02 @ep=3300 θ=3.408 [7.0s]
+         NoReg | N=40 seed=789 ... best_te=3.352e-02 @ep=13000 θ=3.396 [16.2s]
+         NoReg | N=40 seed=1024 ... best_te=3.207e-02 @ep=3400 θ=3.422 [5.8s]
+       WD 1e-3 | N=40 seed=42 ... best_te=3.850e-02 @ep=14600 θ=4.008 [29.7s]
+       WD 1e-3 | N=40 seed=123 ... best_te=3.769e-02 @ep=900 θ=3.455 [6.5s]
+       WD 1e-3 | N=40 seed=456 ... best_te=3.207e-02 @ep=3500 θ=3.609 [10.8s]
+       WD 1e-3 | N=40 seed=789 ... best_te=3.292e-02 @ep=29999 θ=4.100 [49.9s]
+       WD 1e-3 | N=40 seed=1024 ... best_te=3.212e-02 @ep=3800 θ=3.647 [12.2s]
+       WD 3e-3 | N=40 seed=42 ... best_te=3.966e-02 @ep=12900 θ=4.581 [25.2s]
+       WD 3e-3 | N=40 seed=123 ... best_te=3.724e-02 @ep=2400 θ=3.836 [8.8s]
+       WD 3e-3 | N=40 seed=456 ... best_te=3.185e-02 @ep=3900 θ=4.007 [12.5s]
+       WD 3e-3 | N=40 seed=789 ... best_te=3.435e-02 @ep=15100 θ=4.806 [32.3s]
+       WD 3e-3 | N=40 seed=1024 ... best_te=3.235e-02 @ep=4800 θ=4.381 [13.1s]
+       WD 1e-2 | N=40 seed=42 ... best_te=4.855e-02 @ep=4300 θ=5.504 [12.4s]
+       WD 1e-2 | N=40 seed=123 ... best_te=3.397e-02 @ep=7700 θ=3.601 [18.4s]
+       WD 1e-2 | N=40 seed=456 ... best_te=3.297e-02 @ep=5000 θ=4.098 [14.2s]
+       WD 1e-2 | N=40 seed=789 ... best_te=3.837e-02 @ep=4800 θ=5.182 [13.4s]
+       WD 1e-2 | N=40 seed=1024 ... best_te=3.691e-02 @ep=4800 θ=4.788 [13.1s]
+        rho+WD | N=40 seed=42 ... best_te=3.802e-02 @ep=1000 θ=1.368 [9.3s]
+        rho+WD | N=40 seed=123 ... best_te=3.334e-02 @ep=400 θ=1.355 [7.9s]
+        rho+WD | N=40 seed=456 ... best_te=3.254e-02 @ep=600 θ=1.359 [8.3s]
+        rho+WD | N=40 seed=789 ... best_te=3.240e-02 @ep=3100 θ=1.392 [15.0s]
+        rho+WD | N=40 seed=1024 ... best_te=3.294e-02 @ep=900 θ=1.395 [9.2s]
+      Adaptive | N=40 seed=42 ... best_te=3.829e-02 @ep=10000 θ=3.549 [21.4s]
+      Adaptive | N=40 seed=123 ... best_te=3.769e-02 @ep=900 θ=3.455 [6.8s]
+      Adaptive | N=40 seed=456 ... best_te=3.218e-02 @ep=3400 θ=3.548 [10.8s]
+      Adaptive | N=40 seed=789 ... best_te=3.363e-02 @ep=13100 θ=3.544 [27.2s]
+      Adaptive | N=40 seed=1024 ... best_te=3.210e-02 @ep=3600 θ=3.567 [11.6s]
+     Cosine-WD | N=40 seed=42 ... best_te=3.865e-02 @ep=22600 θ=3.512 [42.5s]
+     Cosine-WD | N=40 seed=123 ... best_te=3.726e-02 @ep=2400 θ=3.834 [8.7s]
+     Cosine-WD | N=40 seed=456 ... best_te=3.186e-02 @ep=3900 θ=4.001 [11.6s]
+     Cosine-WD | N=40 seed=789 ... best_te=3.277e-02 @ep=27300 θ=4.437 [52.0s]
+     Cosine-WD | N=40 seed=1024 ... best_te=3.233e-02 @ep=4800 θ=4.358 [12.8s]
+  Saved: /Users/yangkeyin/Documents/GitHub/NN-Complex-Singularity/src/experiments/../../results/exp_h_v4_es/figures/exp_h_v4_es_sgd_n40.png
+
+--- N=40 SGD Summary (Early Stop) ---
+Method               Train   BestTest       ±std   BestEp    ρ_fin
+--------------------------------------------------------------
+NoReg            7.169e-02  3.475e-02 ±2.711e-03     6080    3.407
+WD 1e-3          7.117e-02  3.466e-02 ±2.833e-03    10560    3.764
+WD 3e-3          6.844e-02  3.509e-02 ±2.971e-03     7820    4.322
+WD 1e-2          7.372e-02  3.816e-02 ±5.548e-03     5320    4.635
+rho+WD           6.649e-02  3.385e-02 ±2.110e-03     1200    1.374
+Adaptive         7.130e-02  3.478e-02 ±2.687e-03     6200    3.532
+Cosine-WD        6.769e-02  3.457e-02 ±2.810e-03    12200    4.028
+
+======================================================================
+  N=60 uniform | SGD | patience=3000
+======================================================================
+         NoReg | N=60 seed=42 ... best_te=3.312e-02 @ep=5000 θ=3.408 [9.8s]
+         NoReg | N=60 seed=123 ... best_te=4.235e-02 @ep=1900 θ=3.415 [5.9s]
+         NoReg | N=60 seed=456 ... best_te=3.179e-02 @ep=8100 θ=3.403 [13.4s]
+         NoReg | N=60 seed=789 ... best_te=3.205e-02 @ep=6500 θ=3.397 [11.3s]
+         NoReg | N=60 seed=1024 ... best_te=3.168e-02 @ep=6500 θ=3.425 [11.3s]
+       WD 1e-3 | N=60 seed=42 ... best_te=3.322e-02 @ep=5600 θ=3.742 [14.8s]
+       WD 1e-3 | N=60 seed=123 ... best_te=4.173e-02 @ep=11700 θ=4.161 [30.3s]
+       WD 1e-3 | N=60 seed=456 ... best_te=3.192e-02 @ep=12200 θ=4.183 [29.1s]
+       WD 1e-3 | N=60 seed=789 ... best_te=3.209e-02 @ep=7600 θ=3.853 [19.5s]
+       WD 1e-3 | N=60 seed=1024 ... best_te=3.192e-02 @ep=7900 θ=3.916 [20.6s]
+       WD 3e-3 | N=60 seed=42 ... best_te=3.371e-02 @ep=7700 θ=4.569 [20.0s]
+       WD 3e-3 | N=60 seed=123 ... best_te=4.156e-02 @ep=13600 θ=4.140 [31.2s]
+       WD 3e-3 | N=60 seed=456 ... best_te=3.215e-02 @ep=14100 θ=4.092 [33.1s]
+       WD 3e-3 | N=60 seed=789 ... best_te=3.203e-02 @ep=15000 θ=3.899 [32.1s]
+       WD 3e-3 | N=60 seed=1024 ... best_te=3.258e-02 @ep=10200 θ=4.816 [24.8s]
+       WD 1e-2 | N=60 seed=42 ... best_te=4.632e-02 @ep=5200 θ=4.961 [15.5s]
+       WD 1e-2 | N=60 seed=123 ... best_te=4.853e-02 @ep=5900 θ=4.284 [18.2s]
+       WD 1e-2 | N=60 seed=456 ... best_te=3.641e-02 @ep=4500 θ=4.961 [13.7s]
+       WD 1e-2 | N=60 seed=789 ... best_te=3.643e-02 @ep=5200 θ=4.399 [15.5s]
+       WD 1e-2 | N=60 seed=1024 ... best_te=3.812e-02 @ep=4200 θ=5.640 [14.4s]
+        rho+WD | N=60 seed=42 ... best_te=3.416e-02 @ep=1200 θ=1.371 [11.2s]
+        rho+WD | N=60 seed=123 ... best_te=3.963e-02 @ep=1100 θ=1.367 [11.6s]
+        rho+WD | N=60 seed=456 ... best_te=3.135e-02 @ep=4000 θ=1.409 [19.9s]
+        rho+WD | N=60 seed=789 ... best_te=3.241e-02 @ep=4000 θ=1.404 [19.5s]
+        rho+WD | N=60 seed=1024 ... best_te=3.221e-02 @ep=3300 θ=1.428 [17.6s]
+      Adaptive | N=60 seed=42 ... best_te=3.308e-02 @ep=5200 θ=3.553 [16.2s]
+      Adaptive | N=60 seed=123 ... best_te=4.216e-02 @ep=9100 θ=3.567 [24.0s]
+      Adaptive | N=60 seed=456 ... best_te=3.181e-02 @ep=8400 θ=3.548 [21.9s]
+      Adaptive | N=60 seed=789 ... best_te=3.209e-02 @ep=6600 θ=3.541 [18.2s]
+      Adaptive | N=60 seed=1024 ... best_te=3.171e-02 @ep=6800 θ=3.572 [17.8s]
+     Cosine-WD | N=60 seed=42 ... best_te=3.358e-02 @ep=7600 θ=4.557 [19.9s]
+     Cosine-WD | N=60 seed=123 ... best_te=4.139e-02 @ep=14200 θ=4.047 [31.3s]
+     Cosine-WD | N=60 seed=456 ... best_te=3.161e-02 @ep=26100 θ=3.689 [54.1s]
+     Cosine-WD | N=60 seed=789 ... best_te=3.205e-02 @ep=12800 θ=3.953 [30.3s]
+     Cosine-WD | N=60 seed=1024 ... best_te=3.225e-02 @ep=19600 θ=4.145 [61.3s]
+  Saved: /Users/yangkeyin/Documents/GitHub/NN-Complex-Singularity/src/experiments/../../results/exp_h_v4_es/figures/exp_h_v4_es_sgd_n60.png
+
+--- N=60 SGD Summary (Early Stop) ---
+Method               Train   BestTest       ±std   BestEp    ρ_fin
+--------------------------------------------------------------
+NoReg            6.852e-02  3.420e-02 ±4.108e-03     5600    3.409
+WD 1e-3          6.775e-02  3.417e-02 ±3.807e-03     9000    3.971
+WD 3e-3          6.806e-02  3.441e-02 ±3.626e-03    12120    4.303
+WD 1e-2          7.489e-02  4.116e-02 ±5.197e-03     5000    4.849
+rho+WD           6.891e-02  3.395e-02 ±2.982e-03     2720    1.396
+Adaptive         6.790e-02  3.417e-02 ±4.025e-03     7220    3.556
+Cosine-WD        6.744e-02  3.417e-02 ±3.666e-03    16060    4.078
+
+======================================================================
+  N=80 uniform | SGD | patience=3000
+======================================================================
+         NoReg | N=80 seed=42 ... best_te=3.329e-02 @ep=6700 θ=3.402 [14.4s]
+         NoReg | N=80 seed=123 ... best_te=3.708e-02 @ep=1000 θ=3.400 [5.0s]
+         NoReg | N=80 seed=456 ... best_te=3.235e-02 @ep=6500 θ=3.401 [12.1s]
+         NoReg | N=80 seed=789 ... best_te=3.171e-02 @ep=10400 θ=3.394 [20.8s]
+         NoReg | N=80 seed=1024 ... best_te=3.270e-02 @ep=4300 θ=3.425 [14.4s]
+       WD 1e-3 | N=80 seed=42 ... best_te=3.332e-02 @ep=7900 θ=3.885 [36.3s]
+       WD 1e-3 | N=80 seed=123 ... best_te=3.709e-02 @ep=1100 θ=3.460 [9.2s]
+       WD 1e-3 | N=80 seed=456 ... best_te=3.244e-02 @ep=7900 θ=3.879 [25.3s]
+       WD 1e-3 | N=80 seed=789 ... best_te=3.165e-02 @ep=27000 θ=4.381 [59.2s]
+       WD 1e-3 | N=80 seed=1024 ... best_te=3.283e-02 @ep=5100 θ=3.731 [18.6s]
+       WD 3e-3 | N=80 seed=42 ... best_te=3.383e-02 @ep=9400 θ=4.366 [33.7s]
+       WD 3e-3 | N=80 seed=123 ... best_te=3.565e-02 @ep=11700 θ=5.541 [52.5s]
+       WD 3e-3 | N=80 seed=456 ... best_te=3.314e-02 @ep=10000 θ=4.764 [39.3s]
+       WD 3e-3 | N=80 seed=789 ... best_te=3.158e-02 @ep=14700 θ=4.179 [64.3s]
+       WD 3e-3 | N=80 seed=1024 ... best_te=3.337e-02 @ep=9000 θ=5.105 [54.2s]
+       WD 1e-2 | N=80 seed=42 ... best_te=4.060e-02 @ep=4500 θ=5.841 [14.8s]
+       WD 1e-2 | N=80 seed=123 ... best_te=3.561e-02 @ep=4600 θ=5.395 [14.5s]
+       WD 1e-2 | N=80 seed=456 ... best_te=4.074e-02 @ep=4600 θ=5.056 [14.9s]
+       WD 1e-2 | N=80 seed=789 ... best_te=3.327e-02 @ep=5500 θ=4.381 [15.8s]
+       WD 1e-2 | N=80 seed=1024 ... best_te=4.279e-02 @ep=4400 θ=5.625 [14.4s]
+        rho+WD | N=80 seed=42 ... best_te=3.321e-02 @ep=1200 θ=1.371 [12.3s]
+        rho+WD | N=80 seed=123 ... best_te=3.270e-02 @ep=700 θ=1.360 [11.4s]
+        rho+WD | N=80 seed=456 ... best_te=3.312e-02 @ep=2500 θ=1.389 [14.4s]
+        rho+WD | N=80 seed=789 ... best_te=3.070e-02 @ep=14000 θ=1.476 [226.7s]
+        rho+WD | N=80 seed=1024 ... best_te=3.353e-02 @ep=1300 θ=1.401 [54.8s]
+      Adaptive | N=80 seed=42 ... best_te=3.328e-02 @ep=6900 θ=3.548 [21.9s]
+      Adaptive | N=80 seed=123 ... best_te=3.709e-02 @ep=1100 θ=3.460 [149.8s]
+      Adaptive | N=80 seed=456 ... best_te=3.234e-02 @ep=6700 θ=3.544 [2751.6s]
+      Adaptive | N=80 seed=789 ... best_te=3.174e-02 @ep=10800 θ=3.540 [312.1s]
+      Adaptive | N=80 seed=1024 ... best_te=3.269e-02 @ep=4600 θ=3.571 [21.6s]
+     Cosine-WD | N=80 seed=42 ... best_te=3.363e-02 @ep=10600 θ=4.229 [188.9s]
+     Cosine-WD | N=80 seed=123 ... best_te=3.596e-02 @ep=10800 θ=5.410 [358.2s]
+     Cosine-WD | N=80 seed=456 ... best_te=3.256e-02 @ep=21300 θ=3.862 [385.2s]
+     Cosine-WD | N=80 seed=789 ... best_te=3.160e-02 @ep=16100 θ=4.204 [302.3s]
+     Cosine-WD | N=80 seed=1024 ... best_te=3.315e-02 @ep=11800 θ=4.702 [49.8s]
+  Saved: /Users/yangkeyin/Documents/GitHub/NN-Complex-Singularity/src/experiments/../../results/exp_h_v4_es/figures/exp_h_v4_es_sgd_n80.png
+
+--- N=80 SGD Summary (Early Stop) ---
+Method               Train   BestTest       ±std   BestEp    ρ_fin
+--------------------------------------------------------------
+NoReg            6.080e-02  3.343e-02 ±1.897e-03     5780    3.404
+WD 1e-3          6.073e-02  3.347e-02 ±1.895e-03     9800    3.867
+WD 3e-3          6.066e-02  3.352e-02 ±1.309e-03    10960    4.791
+WD 1e-2          6.679e-02  3.860e-02 ±3.564e-03     4720    5.259
+rho+WD           6.180e-02  3.265e-02 ±1.010e-03     3940    1.399
+Adaptive         6.080e-02  3.343e-02 ±1.899e-03     6020    3.533
+Cosine-WD        6.007e-02  3.338e-02 ±1.457e-03    14120    4.481
+
+All summaries saved to /Users/yangkeyin/Documents/GitHub/NN-Complex-Singularity/src/experiments/../../results/exp_h_v4_es/data/summary_all.json
+
+================================================================================
+CROSS-N COMPARISON (Best Test MSE @ Early Stop)
+================================================================================
+
+--- ADAM ---
+Method                   N=20          N=40          N=60          N=80
+-----------------------------------------------------------------------
+NoReg               4.333e-02     2.547e-02     2.443e-02     1.990e-02
+WD 1e-3             5.107e-02     3.614e-02     3.408e-02     3.332e-02
+WD 3e-3             4.983e-02     3.486e-02     3.435e-02     3.360e-02
+WD 1e-2             5.565e-02     3.523e-02     3.640e-02     3.493e-02
+rho+WD              4.477e-02     2.353e-02     1.991e-02     1.554e-02
+Adaptive            5.024e-02     3.413e-02     3.239e-02     3.339e-02
+Cosine-WD           4.973e-02     3.486e-02     3.434e-02     3.361e-02
+
+--- SGD ---
+Method                   N=20          N=40          N=60          N=80
+-----------------------------------------------------------------------
+NoReg               4.786e-02     3.475e-02     3.420e-02     3.343e-02
+WD 1e-3             4.837e-02     3.466e-02     3.417e-02     3.347e-02
+WD 3e-3             5.137e-02     3.509e-02     3.441e-02     3.352e-02
+WD 1e-2             7.413e-02     3.816e-02     4.116e-02     3.860e-02
+rho+WD              5.095e-02     3.385e-02     3.395e-02     3.265e-02
+Adaptive            4.794e-02     3.478e-02     3.417e-02     3.343e-02
+Cosine-WD           4.861e-02     3.457e-02     3.417e-02     3.338e-02
+
+All done. Results in: /Users/yangkeyin/Documents/GitHub/NN-Complex-Singularity/src/experiments/../../results/exp_h_v4_es
